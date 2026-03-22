@@ -125,6 +125,8 @@ async def chat_endpoint(request: ChatRequest):
         logger.info(result["grader_feedback"])
         
         import re
+import utils.transport
+import utils.session
         uuid_pattern = re.compile(r'^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}', re.IGNORECASE)
         
         sources_sent_to_llm = set()
